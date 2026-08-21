@@ -1,0 +1,6 @@
+{
+  "name": "Bloom Interior Studio",
+  "description": "Bespoke Nigerian interior architecture and design practice based in Lagos and Abuja, specializing in luxury residential estates, executive suites, curated materiality, and turnkey spatial consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
